@@ -1,0 +1,4 @@
+# Adds the "Sponsor" button to this repository, pointing at the support page
+# linked from the profile README's footer.
+custom:
+  - https://buymeacoffee.com/telvincrasta
