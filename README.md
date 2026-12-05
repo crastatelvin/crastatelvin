@@ -111,6 +111,7 @@
   <h3>🏅 GitHub Achievements</h3>
   <a href="https://github.com/crastatelvin?tab=achievements" target="_blank"><img src="https://img.shields.io/badge/Quickdraw-Earned-00FF9C?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Quickdraw achievement" height="28" /></a>&nbsp;
   <a href="https://github.com/crastatelvin?tab=achievements" target="_blank"><img src="https://img.shields.io/badge/YOLO-Earned-7C5CFF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="YOLO achievement" height="28" /></a>&nbsp;
+  <a href="https://github.com/crastatelvin?tab=achievements" target="_blank"><img src="https://img.shields.io/badge/Pull%20Shark-Earned-0969DA?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Pull Shark achievement" height="28" /></a>&nbsp;
   <a href="https://github.com/crastatelvin?tab=achievements" target="_blank"><img src="https://img.shields.io/badge/View%20all-Achievements-1F6FEB?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="View all GitHub achievements" height="28" /></a>
 </div>
 
